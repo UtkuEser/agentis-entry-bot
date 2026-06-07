@@ -1,0 +1,33 @@
+{
+  "name": "agentis-entry-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "chrome:debug": "node src/startChrome.js",
+    "test:navigate-hotel": "node src/testNavigateHotel.js",
+    "discover:hotel-form": "node src/discoverHotelForm.js",
+    "discover:hotel-edit": "node src/discoverHotelEdit.js",
+    "test:open-hotel-add": "node src/testOpenHotelAdd.js",
+    "fill:hotel-add": "node src/fillHotelAdd.js",
+    "discover:hotel-create": "node src/discoverHotelCreate.js",
+    "fill:hotel-edit": "node src/fillHotelEdit.js",
+    "probe:mini-editors": "node src/probeMiniEditors.js",
+    "save:hotel-edit": "node src/saveHotelEdit.js",
+    "verify:hotel-edit": "node src/verifyHotelEdit.js",
+    "run:hotel:first": "node src/runHotelAutomation.js",
+    "run:hotel:batch-test": "node src/runHotelBatchTest.js",
+    "run:hotel:remaining": "node src/runHotelRemaining.js",
+    "repair:hotel:all": "node src/repairHotelAll.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "playwright": "^1.60.0",
+    "xlsx": "^0.18.5"
+  }
+}
